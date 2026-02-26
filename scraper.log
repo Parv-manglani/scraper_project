@@ -1,0 +1,29 @@
+2026-02-26 11:09:49,013 - INFO - Processing https://theresanaiforthat.com/
+2026-02-26 11:09:51,403 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:09:53,347 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:09:56,625 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:10:00,630 - WARNING - Requests failed \u2192 Playwright fallback for https://theresanaiforthat.com/
+2026-02-26 11:10:22,962 - WARNING - CAPTCHA / Block detected at https://theresanaiforthat.com/
+2026-02-26 11:10:22,962 - INFO - Scraping completed successfully
+2026-02-26 11:12:44,470 - INFO - Processing https://theresanaiforthat.com/
+2026-02-26 11:12:46,710 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:12:48,861 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:12:51,830 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:12:55,833 - WARNING - Requests failed \u2192 Playwright fallback for https://theresanaiforthat.com/
+2026-02-26 11:13:02,410 - WARNING - CAPTCHA / Block detected at https://theresanaiforthat.com/
+2026-02-26 11:13:02,410 - INFO - Processing http://books.toscrape.com/
+2026-02-26 11:13:09,990 - INFO - Processing https://www.indiehackers.com
+2026-02-26 11:13:11,186 - WARNING - Skipping https://www.indiehackers.com: disallowed by robots.txt
+2026-02-26 11:13:11,188 - INFO - Scraping completed successfully
+2026-02-26 11:14:32,850 - INFO - Processing https://theresanaiforthat.com/
+2026-02-26 11:14:35,144 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:14:37,099 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:14:40,066 - WARNING - https://theresanaiforthat.com/ returned status 403
+2026-02-26 11:14:44,070 - WARNING - Requests failed \u2192 Playwright fallback for https://theresanaiforthat.com/
+2026-02-26 11:14:51,777 - WARNING - CAPTCHA / Block detected at https://theresanaiforthat.com/
+2026-02-26 11:14:51,777 - INFO - Processing http://books.toscrape.com/
+2026-02-26 11:14:58,654 - INFO - Processing https://www.indiehackers.com
+2026-02-26 11:14:59,741 - WARNING - Skipping https://www.indiehackers.com: disallowed by robots.txt
+2026-02-26 11:14:59,741 - INFO - Processing https://www.bbc.com/news
+2026-02-26 11:15:01,466 - INFO - JS-heavy page detected \u2192 Using Playwright for https://www.bbc.com/news
+2026-02-26 11:15:09,447 - INFO - Scraping completed successfully

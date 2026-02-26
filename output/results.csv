@@ -1,0 +1,5 @@
+url,title,h1,meta_description,rating,review_count,pricing,status
+https://theresanaiforthat.com/,,,,,,,blocked
+http://books.toscrape.com/,All products | Books to Scrape - Sandbox,All products,,,,,ok
+https://www.indiehackers.com,,,,,,,skipped
+https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",NewsNews,"Visit BBC News for the latest news, breaking news, video, audio and analysis. BBC News provides trusted World, U.S. and U.K. news as well as local and regional perspectives. Also entertainment, climate, business, science, technology and health news.",,,,ok

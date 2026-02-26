@@ -1,0 +1,1403 @@
+[
+    {
+        "url": "https://theresanaiforthat.com/",
+        "status": "blocked"
+    },
+    {
+        "url": "http://books.toscrape.com/",
+        "title": "All products | Books to Scrape - Sandbox",
+        "h1": "All products",
+        "meta_description": "",
+        "rating": null,
+        "review_count": null,
+        "pricing": null,
+        "ctas": [
+            {
+                "text": "Books to Scrape",
+                "link": "index.html"
+            },
+            {
+                "text": "Home",
+                "link": "index.html"
+            },
+            {
+                "text": "Books",
+                "link": "catalogue/category/books_1/index.html"
+            },
+            {
+                "text": "Travel",
+                "link": "catalogue/category/books/travel_2/index.html"
+            },
+            {
+                "text": "Mystery",
+                "link": "catalogue/category/books/mystery_3/index.html"
+            },
+            {
+                "text": "Historical Fiction",
+                "link": "catalogue/category/books/historical-fiction_4/index.html"
+            },
+            {
+                "text": "Sequential Art",
+                "link": "catalogue/category/books/sequential-art_5/index.html"
+            },
+            {
+                "text": "Classics",
+                "link": "catalogue/category/books/classics_6/index.html"
+            },
+            {
+                "text": "Philosophy",
+                "link": "catalogue/category/books/philosophy_7/index.html"
+            },
+            {
+                "text": "Romance",
+                "link": "catalogue/category/books/romance_8/index.html"
+            },
+            {
+                "text": "Womens Fiction",
+                "link": "catalogue/category/books/womens-fiction_9/index.html"
+            },
+            {
+                "text": "Fiction",
+                "link": "catalogue/category/books/fiction_10/index.html"
+            },
+            {
+                "text": "Childrens",
+                "link": "catalogue/category/books/childrens_11/index.html"
+            },
+            {
+                "text": "Religion",
+                "link": "catalogue/category/books/religion_12/index.html"
+            },
+            {
+                "text": "Nonfiction",
+                "link": "catalogue/category/books/nonfiction_13/index.html"
+            },
+            {
+                "text": "Music",
+                "link": "catalogue/category/books/music_14/index.html"
+            },
+            {
+                "text": "Default",
+                "link": "catalogue/category/books/default_15/index.html"
+            },
+            {
+                "text": "Science Fiction",
+                "link": "catalogue/category/books/science-fiction_16/index.html"
+            },
+            {
+                "text": "Sports and Games",
+                "link": "catalogue/category/books/sports-and-games_17/index.html"
+            },
+            {
+                "text": "Add a comment",
+                "link": "catalogue/category/books/add-a-comment_18/index.html"
+            },
+            {
+                "text": "Fantasy",
+                "link": "catalogue/category/books/fantasy_19/index.html"
+            },
+            {
+                "text": "New Adult",
+                "link": "catalogue/category/books/new-adult_20/index.html"
+            },
+            {
+                "text": "Young Adult",
+                "link": "catalogue/category/books/young-adult_21/index.html"
+            },
+            {
+                "text": "Science",
+                "link": "catalogue/category/books/science_22/index.html"
+            },
+            {
+                "text": "Poetry",
+                "link": "catalogue/category/books/poetry_23/index.html"
+            },
+            {
+                "text": "Paranormal",
+                "link": "catalogue/category/books/paranormal_24/index.html"
+            },
+            {
+                "text": "Art",
+                "link": "catalogue/category/books/art_25/index.html"
+            },
+            {
+                "text": "Psychology",
+                "link": "catalogue/category/books/psychology_26/index.html"
+            },
+            {
+                "text": "Autobiography",
+                "link": "catalogue/category/books/autobiography_27/index.html"
+            },
+            {
+                "text": "Parenting",
+                "link": "catalogue/category/books/parenting_28/index.html"
+            },
+            {
+                "text": "Adult Fiction",
+                "link": "catalogue/category/books/adult-fiction_29/index.html"
+            },
+            {
+                "text": "Humor",
+                "link": "catalogue/category/books/humor_30/index.html"
+            },
+            {
+                "text": "Horror",
+                "link": "catalogue/category/books/horror_31/index.html"
+            },
+            {
+                "text": "History",
+                "link": "catalogue/category/books/history_32/index.html"
+            },
+            {
+                "text": "Food and Drink",
+                "link": "catalogue/category/books/food-and-drink_33/index.html"
+            },
+            {
+                "text": "Christian Fiction",
+                "link": "catalogue/category/books/christian-fiction_34/index.html"
+            },
+            {
+                "text": "Business",
+                "link": "catalogue/category/books/business_35/index.html"
+            },
+            {
+                "text": "Biography",
+                "link": "catalogue/category/books/biography_36/index.html"
+            },
+            {
+                "text": "Thriller",
+                "link": "catalogue/category/books/thriller_37/index.html"
+            },
+            {
+                "text": "Contemporary",
+                "link": "catalogue/category/books/contemporary_38/index.html"
+            },
+            {
+                "text": "Spirituality",
+                "link": "catalogue/category/books/spirituality_39/index.html"
+            },
+            {
+                "text": "Academic",
+                "link": "catalogue/category/books/academic_40/index.html"
+            },
+            {
+                "text": "Self Help",
+                "link": "catalogue/category/books/self-help_41/index.html"
+            },
+            {
+                "text": "Historical",
+                "link": "catalogue/category/books/historical_42/index.html"
+            },
+            {
+                "text": "Christian",
+                "link": "catalogue/category/books/christian_43/index.html"
+            },
+            {
+                "text": "Suspense",
+                "link": "catalogue/category/books/suspense_44/index.html"
+            },
+            {
+                "text": "Short Stories",
+                "link": "catalogue/category/books/short-stories_45/index.html"
+            },
+            {
+                "text": "Novels",
+                "link": "catalogue/category/books/novels_46/index.html"
+            },
+            {
+                "text": "Health",
+                "link": "catalogue/category/books/health_47/index.html"
+            },
+            {
+                "text": "Politics",
+                "link": "catalogue/category/books/politics_48/index.html"
+            },
+            {
+                "text": "Cultural",
+                "link": "catalogue/category/books/cultural_49/index.html"
+            },
+            {
+                "text": "Erotica",
+                "link": "catalogue/category/books/erotica_50/index.html"
+            },
+            {
+                "text": "Crime",
+                "link": "catalogue/category/books/crime_51/index.html"
+            },
+            {
+                "text": "A Light in the ...",
+                "link": "catalogue/a-light-in-the-attic_1000/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Tipping the Velvet",
+                "link": "catalogue/tipping-the-velvet_999/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Soumission",
+                "link": "catalogue/soumission_998/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Sharp Objects",
+                "link": "catalogue/sharp-objects_997/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Sapiens: A Brief History ...",
+                "link": "catalogue/sapiens-a-brief-history-of-humankind_996/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "The Requiem Red",
+                "link": "catalogue/the-requiem-red_995/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "The Dirty Little Secrets ...",
+                "link": "catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "The Coming Woman: A ...",
+                "link": "catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "The Boys in the ...",
+                "link": "catalogue/the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "The Black Maria",
+                "link": "catalogue/the-black-maria_991/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Starving Hearts (Triangular Trade ...",
+                "link": "catalogue/starving-hearts-triangular-trade-trilogy-1_990/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Shakespeare's Sonnets",
+                "link": "catalogue/shakespeares-sonnets_989/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Set Me Free",
+                "link": "catalogue/set-me-free_988/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Scott Pilgrim's Precious Little ...",
+                "link": "catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Rip it Up and ...",
+                "link": "catalogue/rip-it-up-and-start-again_986/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Our Band Could Be ...",
+                "link": "catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Olio",
+                "link": "catalogue/olio_984/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Mesaerion: The Best Science ...",
+                "link": "catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "Libertarianism for Beginners",
+                "link": "catalogue/libertarianism-for-beginners_982/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "It's Only the Himalayas",
+                "link": "catalogue/its-only-the-himalayas_981/index.html"
+            },
+            {
+                "text": "Add to basket",
+                "link": null
+            },
+            {
+                "text": "next",
+                "link": "catalogue/page-2.html"
+            }
+        ],
+        "status": "ok"
+    },
+    {
+        "url": "https://www.indiehackers.com",
+        "status": "skipped",
+        "reason": "disallowed by robots.txt"
+    },
+    {
+        "url": "https://www.bbc.com/news",
+        "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",
+        "h1": "NewsNews",
+        "meta_description": "Visit BBC News for the latest news, breaking news, video, audio and analysis. BBC News provides trusted World, U.S. and U.K. news as well as local and regional perspectives. Also entertainment, climate, business, science, technology and health news.",
+        "rating": null,
+        "review_count": null,
+        "pricing": null,
+        "ctas": [
+            {
+                "text": "Skip to content",
+                "link": "#main-content"
+            },
+            {
+                "text": "British Broadcasting Corporation",
+                "link": "/"
+            },
+            {
+                "text": "Register",
+                "link": "https://session.bbc.com/session?action=register&userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2Fnews"
+            },
+            {
+                "text": "Register",
+                "link": null
+            },
+            {
+                "text": "Sign In",
+                "link": "https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2Fnews"
+            },
+            {
+                "text": "Sign In",
+                "link": null
+            },
+            {
+                "text": "Home",
+                "link": "/"
+            },
+            {
+                "text": "News",
+                "link": "/news"
+            },
+            {
+                "text": "Sport",
+                "link": "/sport"
+            },
+            {
+                "text": "Business",
+                "link": "/business"
+            },
+            {
+                "text": "Technology",
+                "link": "/technology"
+            },
+            {
+                "text": "Health",
+                "link": "/health"
+            },
+            {
+                "text": "Culture",
+                "link": "/culture"
+            },
+            {
+                "text": "Arts",
+                "link": "/arts"
+            },
+            {
+                "text": "Travel",
+                "link": "/travel"
+            },
+            {
+                "text": "Earth",
+                "link": "/future-planet"
+            },
+            {
+                "text": "Audio",
+                "link": "/audio"
+            },
+            {
+                "text": "Video",
+                "link": "/video"
+            },
+            {
+                "text": "Live",
+                "link": "/live"
+            },
+            {
+                "text": "US & Canada",
+                "link": "/news/us-canada"
+            },
+            {
+                "text": "UK",
+                "link": "/news/uk"
+            },
+            {
+                "text": "Africa",
+                "link": "/news/world/africa"
+            },
+            {
+                "text": "Asia",
+                "link": "/news/world/asia"
+            },
+            {
+                "text": "Australia",
+                "link": "/news/world/australia"
+            },
+            {
+                "text": "Europe",
+                "link": "/news/world/europe"
+            },
+            {
+                "text": "Latin America",
+                "link": "/news/world/latin_america"
+            },
+            {
+                "text": "Middle East",
+                "link": "/news/world/middle_east"
+            },
+            {
+                "text": "In Pictures",
+                "link": "/news/in_pictures"
+            },
+            {
+                "text": "BBC InDepth",
+                "link": "/news/bbcindepth"
+            },
+            {
+                "text": "BBC Verify",
+                "link": "/news/bbcverify"
+            },
+            {
+                "text": "Home",
+                "link": "/home"
+            },
+            {
+                "text": "News",
+                "link": "/news"
+            },
+            {
+                "text": "US & Canada",
+                "link": "/news/us-canada"
+            },
+            {
+                "text": "UK",
+                "link": "/news/uk"
+            },
+            {
+                "text": "UK Politics",
+                "link": "/news/politics"
+            },
+            {
+                "text": "England",
+                "link": "/news/england"
+            },
+            {
+                "text": "N. Ireland",
+                "link": "/news/northern_ireland"
+            },
+            {
+                "text": "N. Ireland Politics",
+                "link": "/news/northern_ireland/northern_ireland_politics"
+            },
+            {
+                "text": "Scotland",
+                "link": "/news/scotland"
+            },
+            {
+                "text": "Scotland Politics",
+                "link": "/news/scotland/scotland_politics"
+            },
+            {
+                "text": "Wales",
+                "link": "/news/wales"
+            },
+            {
+                "text": "Wales Politics",
+                "link": "/news/wales/wales_politics"
+            },
+            {
+                "text": "Africa",
+                "link": "/news/world/africa"
+            },
+            {
+                "text": "Asia",
+                "link": "/news/world/asia"
+            },
+            {
+                "text": "China",
+                "link": "/news/world/asia/china"
+            },
+            {
+                "text": "India",
+                "link": "/news/world/asia/india"
+            },
+            {
+                "text": "Australia",
+                "link": "/news/world/australia"
+            },
+            {
+                "text": "Europe",
+                "link": "/news/world/europe"
+            },
+            {
+                "text": "Latin America",
+                "link": "/news/world/latin_america"
+            },
+            {
+                "text": "Middle East",
+                "link": "/news/world/middle_east"
+            },
+            {
+                "text": "In Pictures",
+                "link": "/news/in_pictures"
+            },
+            {
+                "text": "BBC InDepth",
+                "link": "/news/bbcindepth"
+            },
+            {
+                "text": "BBC Verify",
+                "link": "/news/bbcverify"
+            },
+            {
+                "text": "Sport",
+                "link": "/sport"
+            },
+            {
+                "text": "Business",
+                "link": "/business"
+            },
+            {
+                "text": "World of Business",
+                "link": "/business/world-of-business"
+            },
+            {
+                "text": "Technology of Business",
+                "link": "/business/technology-of-business"
+            },
+            {
+                "text": "NYSE Opening Bell",
+                "link": "/business/opening-bell"
+            },
+            {
+                "text": "Technology",
+                "link": "/technology"
+            },
+            {
+                "text": "Artificial Intelligence",
+                "link": "/technology/artificial-intelligence"
+            },
+            {
+                "text": "AI v the Mind",
+                "link": "/technology/ai-v-the-mind"
+            },
+            {
+                "text": "Health",
+                "link": "/health"
+            },
+            {
+                "text": "Culture",
+                "link": "/culture"
+            },
+            {
+                "text": "Film & TV",
+                "link": "/culture/film-tv"
+            },
+            {
+                "text": "Music",
+                "link": "/culture/music"
+            },
+            {
+                "text": "Art & Design",
+                "link": "/culture/art"
+            },
+            {
+                "text": "Style",
+                "link": "/culture/style"
+            },
+            {
+                "text": "Books",
+                "link": "/culture/books"
+            },
+            {
+                "text": "Entertainment News",
+                "link": "/culture/entertainment-news"
+            },
+            {
+                "text": "Arts",
+                "link": "/arts"
+            },
+            {
+                "text": "Arts in Motion",
+                "link": "/arts/arts-in-motion"
+            },
+            {
+                "text": "Travel",
+                "link": "/travel"
+            },
+            {
+                "text": "Destinations",
+                "link": "/travel/destinations"
+            },
+            {
+                "text": "Africa",
+                "link": "/travel/destinations/africa"
+            },
+            {
+                "text": "Antarctica",
+                "link": "/travel/destinations/antarctica"
+            },
+            {
+                "text": "Asia",
+                "link": "/travel/destinations/asia"
+            },
+            {
+                "text": "Australia and Pacific",
+                "link": "/travel/destinations/australia-and-pacific"
+            },
+            {
+                "text": "Caribbean & Bermuda",
+                "link": "/travel/destinations/caribbean"
+            },
+            {
+                "text": "Central America",
+                "link": "/travel/destinations/central-america"
+            },
+            {
+                "text": "Europe",
+                "link": "/travel/destinations/europe"
+            },
+            {
+                "text": "Middle East",
+                "link": "/travel/destinations/middle-east"
+            },
+            {
+                "text": "North America",
+                "link": "/travel/destinations/north-america"
+            },
+            {
+                "text": "South America",
+                "link": "/travel/destinations/south-america"
+            },
+            {
+                "text": "World’s Table",
+                "link": "/travel/worlds-table"
+            },
+            {
+                "text": "Culture & Experiences",
+                "link": "/travel/cultural-experiences"
+            },
+            {
+                "text": "Adventures",
+                "link": "/travel/adventures"
+            },
+            {
+                "text": "The SpeciaList",
+                "link": "/travel/specialist"
+            },
+            {
+                "text": "Earth",
+                "link": "/future-planet"
+            },
+            {
+                "text": "Science",
+                "link": "/innovation/science"
+            },
+            {
+                "text": "Natural Wonders",
+                "link": "/future-planet/natural-wonders"
+            },
+            {
+                "text": "Climate Solutions",
+                "link": "/future-planet/solutions"
+            },
+            {
+                "text": "Sustainable Business",
+                "link": "/future-planet/sustainable-business"
+            },
+            {
+                "text": "Green Living",
+                "link": "/future-planet/green-living"
+            },
+            {
+                "text": "Audio",
+                "link": "/audio"
+            },
+            {
+                "text": "Podcast Categories",
+                "link": "/audio/categories"
+            },
+            {
+                "text": "Radio",
+                "link": "/audio/stations"
+            },
+            {
+                "text": "Audio FAQs",
+                "link": "/undefined"
+            },
+            {
+                "text": "Video",
+                "link": "/video"
+            },
+            {
+                "text": "BBC Maestro",
+                "link": "/video/bbc-maestro"
+            },
+            {
+                "text": "Discover the World",
+                "link": "/video/discover-the-world"
+            },
+            {
+                "text": "Live",
+                "link": "/live"
+            },
+            {
+                "text": "Live News",
+                "link": "/live/news"
+            },
+            {
+                "text": "Live Sport",
+                "link": "/live/sport"
+            },
+            {
+                "text": "Home",
+                "link": "/"
+            },
+            {
+                "text": "Home",
+                "link": null
+            },
+            {
+                "text": "News",
+                "link": null
+            },
+            {
+                "text": "Sport",
+                "link": "/sport"
+            },
+            {
+                "text": "Sport",
+                "link": null
+            },
+            {
+                "text": "Business",
+                "link": null
+            },
+            {
+                "text": "Technology",
+                "link": null
+            },
+            {
+                "text": "Health",
+                "link": "/health"
+            },
+            {
+                "text": "Health",
+                "link": null
+            },
+            {
+                "text": "Culture",
+                "link": null
+            },
+            {
+                "text": "Arts",
+                "link": null
+            },
+            {
+                "text": "Travel",
+                "link": null
+            },
+            {
+                "text": "Earth",
+                "link": null
+            },
+            {
+                "text": "Audio",
+                "link": null
+            },
+            {
+                "text": "Video",
+                "link": null
+            },
+            {
+                "text": "Live",
+                "link": null
+            },
+            {
+                "text": "Weather",
+                "link": "https://www.bbc.com/weather"
+            },
+            {
+                "text": "Weather",
+                "link": null
+            },
+            {
+                "text": "Newsletters",
+                "link": "https://www.bbc.com/newsletters"
+            },
+            {
+                "text": "Newsletters",
+                "link": null
+            },
+            {
+                "text": "'Fear is everywhere': BBC reports from Mexican city turned into war zone by drug cartel feudCuliacán in northern Mexico has seen a surge in violence as rival factions of the Sinaloa cartel battle for control.13 hrs agoLatin America",
+                "link": "/news/articles/cx2g3vmde0eo"
+            },
+            {
+                "text": "Shot in school uniform: BBC reveals police order led to Gen Z protest killingsNew evidence reveals what happened when 19 people were shot dead in  Kathmandu last September.6 hrs agoAsia",
+                "link": "/news/articles/c4g5qx357dzo"
+            },
+            {
+                "text": "'I can't breathe any more': Inside the night a mob burned a newspaperA journalist recounts the night a mob torched the Daily Star, trapping 28 staff on the roof.5 hrs agoAsia",
+                "link": "/news/articles/c74xge7z8gqo"
+            },
+            {
+                "text": "Australian PM apologises after calling child sex abuse survivor and advocate 'difficult'Former Australian of the Year Grace Tame said the word was a \"misogynist's code for a woman who won't comply\".1 hr agoAustralia",
+                "link": "/news/articles/cvg3jvkpdn2o"
+            },
+            {
+                "text": "North Korea could 'get along' with US, says Kim Jong UnKim said they could get along if the US accepts that Pyongyang's nuclear weapons are here to stay.19 mins agoWorld",
+                "link": "/news/articles/c0q3747jvnwo"
+            },
+            {
+                "text": "Hong Kong tycoon Jimmy Lai wins appeal against fraud convictionThe 78-year-old Lai, however, remains detained for a separate national security case.2 hrs agoAsia",
+                "link": "/news/articles/c5ykq2ykd6zo"
+            },
+            {
+                "text": "Watch: BBC on streets of Mexican city gripped by deadly cartel violenceBBC international correspondent Quentin Sommerville travelled to Culiacán in northern Sinaloa state following an explosion in violence.7 hrs agoLatin America",
+                "link": "/news/videos/cqlgz0xk5zyo"
+            },
+            {
+                "text": "Why Asian firms are not cheering Trump tariff rulingThe US Supreme Court's decision to block a pillar of US trade policy has caused yet more uncertainty.7 hrs agoBusiness",
+                "link": "/news/articles/cdr2kmjd31ro"
+            },
+            {
+                "text": "Four shot dead on US-registered speedboat were Cuban nationals, Cuba says",
+                "link": "/news/articles/c24drvj8yl2o"
+            },
+            {
+                "text": "US 'suitcase murderer' deported from Bali after 11 years in jail",
+                "link": "/news/articles/cdxg2r11g35o"
+            },
+            {
+                "text": "US and Iran to hold talks as pressure for nuclear deal builds",
+                "link": "/news/articles/cvg1vd95nl9o"
+            },
+            {
+                "text": "Orbán accuses Ukraine of disrupting oil supplies to Hungary",
+                "link": "/news/articles/c5ykq0vqn5go"
+            },
+            {
+                "text": "German chancellor warns of trade imbalance with China during first Beijing trip",
+                "link": "/news/articles/c5yjpke8072o"
+            },
+            {
+                "text": "Trail goes cold for conspiracy theorist gunman six months onDezi Freeman fled into bushland after allegedly gunning down two police officers in August.11 hrs agoAustralia",
+                "link": "/news/articles/cm280j2jgvyo"
+            },
+            {
+                "text": "Nepal election 2026: When is the vote and who are the main candidates?This election will be the first since deadly youth protests toppled the government in 2025.6 hrs agoAsia",
+                "link": "/news/articles/cev7z9802zjo"
+            },
+            {
+                "text": "'I can't breathe any more': Inside the night a mob burned a newspaperA journalist recounts the night a mob torched the Daily Star, trapping 28 staff on the roof.5 hrs agoAsia",
+                "link": "/news/articles/c74xge7z8gqo"
+            },
+            {
+                "text": "BBC sees damage in Puerto Vallarta after Mexican cartel violenceBBC's Will Grant visits Puerto Vallarta, a popular coastal resort town, to see the damage.24 hrs agoLatin America",
+                "link": "/news/videos/cly07z35dn4o"
+            },
+            {
+                "text": "Is Ethiopia heading back to war in Tigray?Many people are again leaving the region of Tigray just over three years after the civil war there ended.5 hrs agoAfrica",
+                "link": "/news/articles/cwygrnjz9wro"
+            },
+            {
+                "text": "Brazil floods: 'I saw people trapped in their homes crying for help'Dozens of people have died in landslides and flooding in the Brazilian state of Minas Gerais.16 hrs agoLatin America",
+                "link": "/news/articles/clygx788x7go"
+            },
+            {
+                "text": "Fact-checking Trump's longest ever State of the UnionPresident Donald Trump said the US \"is winning again\" - making a series of claims about his record in a speech which lasted almost two hours.19 hrs agoUS & Canada",
+                "link": "/news/articles/cgmlzg0p8k2o"
+            },
+            {
+                "text": "1Watch: BBC on streets of Mexican city gripped by deadly cartel violence",
+                "link": "/news/videos/cqlgz0xk5zyo"
+            },
+            {
+                "text": "2Watch: Moment a sinkhole in Omaha traps cars and drivers",
+                "link": "/news/videos/c2k8nvy77jqo"
+            },
+            {
+                "text": "3Analysis: Trump's main themes and who he hoped to win over",
+                "link": "/news/videos/crrx2y0jwpvo"
+            },
+            {
+                "text": "4Watch: Iran, Olympics and partisan divisions among takeaways from Trump speech",
+                "link": "/news/videos/c2lr74lgx7qo"
+            },
+            {
+                "text": "5'Anyone who runs is shot': Watch Russian soldiers describe killings of troops who refuse orders",
+                "link": "/news/videos/cx2rql99rwxo"
+            },
+            {
+                "text": "Two charged over alleged murder of Sydney grandfather kidnapped by mistakePolice say the 85-year-old, taken from his home almost two weeks ago, was not the intended target.3 hrs agoAustralia",
+                "link": "/news/articles/cpw011vpgy9o"
+            },
+            {
+                "text": "Chip giant Nvidia defies AI concerns with record $215bn revenueDemand for Nvidia chips rose even as the company sets out to create AI products of its own.6 hrs agoTechnology",
+                "link": "/news/articles/c80jgd8yljko"
+            },
+            {
+                "text": "Trump's surgeon general pick won't commit outright to vaccines, and other key takeawaysCasey Means was questioned in a confirmation hearing on everything from her stance on the flu shot to her lack of an active medical licence.7 hrs agoUS & Canada",
+                "link": "/news/articles/c9q5y2yqw2zo"
+            },
+            {
+                "text": "Swiss bar fire victims to get solidarity payoutThe so-called solidarity contribution will go to each of the 115 injured and the families of the 41 who died.13 hrs agoWorld",
+                "link": "/news/articles/c1e9d6pd9ejo"
+            },
+            {
+                "text": "Sperm swim more quickly in summer, study findsUnderstanding the seasonal patterns of sperm could improve fertility treatments, by optimising the timing of treatment, the reasearchers say.12 hrs ago",
+                "link": "/news/articles/crl45x52ejgo"
+            },
+            {
+                "text": "Don't break up NewJeans and I'll forgo $18m payout, says ex-K-pop bossMin Hee-jin has said she \"can no longer bear to watch\" the group get \"torn apart\".22 hrs ago",
+                "link": "/news/articles/c98qd17e274o"
+            },
+            {
+                "text": "Hong Kong tycoon Jimmy Lai wins appeal against fraud convictionThe 78-year-old Lai, however, remains detained for a separate national security case.2 hrs agoAsia",
+                "link": "/news/articles/c5ykq2ykd6zo"
+            },
+            {
+                "text": "1'Fear is everywhere': BBC reports from Mexican city turned into war zone by drug cartel feud",
+                "link": "/news/articles/cx2g3vmde0eo"
+            },
+            {
+                "text": "2A New York City snowball fight gone wrong leaves Mayor Mamdani at odds with police",
+                "link": "/news/articles/cwyxlgkj0k3o"
+            },
+            {
+                "text": "3Shot in school uniform: BBC reveals police order led to Gen Z protest killings",
+                "link": "/news/articles/c4g5qx357dzo"
+            },
+            {
+                "text": "4Four shot dead on US-registered speedboat were Cuban nationals, Cuba says",
+                "link": "/news/articles/c24drvj8yl2o"
+            },
+            {
+                "text": "5Hong Kong tycoon Jimmy Lai wins appeal against fraud conviction",
+                "link": "/news/articles/c5ykq2ykd6zo"
+            },
+            {
+                "text": "6Australian PM apologises after calling child sex abuse survivor and advocate 'difficult'",
+                "link": "/news/articles/cvg3jvkpdn2o"
+            },
+            {
+                "text": "7Why Asian firms are not cheering Trump tariff ruling",
+                "link": "/news/articles/cdr2kmjd31ro"
+            },
+            {
+                "text": "8'The second home ban has breathed new life into my village'",
+                "link": "/news/articles/cy59gznnz0zo"
+            },
+            {
+                "text": "9Trump's surgeon general pick won't commit outright to vaccines, and other key takeaways",
+                "link": "/news/articles/c9q5y2yqw2zo"
+            },
+            {
+                "text": "10US and Iran to hold talks as pressure for nuclear deal builds",
+                "link": "/news/articles/cvg1vd95nl9o"
+            },
+            {
+                "text": "Real Madrid win 'for everyone who stands against racism'Real Madrid's win against Benfica was a \"victory for everyone who stands against racism\", midfielder Aurelien Tchouameni says.5 hrs agoEuropean Football",
+                "link": "/sport/football/articles/cewzn4leyx1o"
+            },
+            {
+                "text": "Galatasaray hold off Juventus in epic extra-time thrillerVictor Osimhen and Baris Yilmaz score in extra time as Galatasaray held off a stirring fightback from 10-man Juventus to reach the last 16 of the Champions League, where they will face either Liverpool or Tottenham.",
+                "link": "https://www.bbc.com/sport/football/live/cjd9z9k5dd2t"
+            },
+            {
+                "text": "Bizarre VAR? Why Kelly's second yellow card became 'awful' straight redAn 'awful' decision, or 'always going to be a red'? Why Juventus' Lloyd Kelly's second yellow card became a straight red in his side's Champions League exit at the hands of Galatasaray.6 hrs agoEuropean Football",
+                "link": "/sport/football/articles/cj32yy0vn3xo"
+            },
+            {
+                "text": "Britain's Draper beaten by Rinderknech in DubaiBritish number one Jack Draper suffers a second-round loss to Frenchman Arthur Rinderknech on his ATP Tour comeback at the Dubai Tennis Championships.8 hrs agoTennis",
+                "link": "/sport/tennis/articles/cy4wjnxy8xeo"
+            },
+            {
+                "text": "Sri Lanka collapse against New Zealand to exit T20 World CupCo-hosts Sri Lanka are out of the T20 World Cup after collapsing to a 61-run defeat by New Zealand in Colombo.13 hrs agoCricket",
+                "link": "/sport/cricket/articles/c3v7zwxdw4zo"
+            },
+            {
+                "text": "Holders PSG knock out 10-man Monaco to reach last 16Holders Paris St-Germain beat 10-man Monaco to advance to the last 16 of the Champions League.",
+                "link": "https://www.bbc.com/sport/football/live/cn9ejeldr20t"
+            },
+            {
+                "text": "Dubois refuses world champion Wardley's fist bumpDaniel Dubois refuses a fist bump from world champion Fabio Wardley at a lively news conference in London to promote their world title fight in May.11 hrs agoBoxing",
+                "link": "/sport/boxing/articles/cge82gvnpepo"
+            },
+            {
+                "text": "British Broadcasting Corporation",
+                "link": "/"
+            },
+            {
+                "text": "Home",
+                "link": "https://www.bbc.com/"
+            },
+            {
+                "text": "News",
+                "link": "/news"
+            },
+            {
+                "text": "Sport",
+                "link": "/sport"
+            },
+            {
+                "text": "Business",
+                "link": "/business"
+            },
+            {
+                "text": "Technology",
+                "link": "/technology"
+            },
+            {
+                "text": "Health",
+                "link": "/health"
+            },
+            {
+                "text": "Culture",
+                "link": "/culture"
+            },
+            {
+                "text": "Arts",
+                "link": "/arts"
+            },
+            {
+                "text": "Travel",
+                "link": "/travel"
+            },
+            {
+                "text": "Earth",
+                "link": "/future-planet"
+            },
+            {
+                "text": "Audio",
+                "link": "/audio"
+            },
+            {
+                "text": "Video",
+                "link": "/video"
+            },
+            {
+                "text": "Live",
+                "link": "/live"
+            },
+            {
+                "text": "Weather",
+                "link": "https://www.bbc.com/weather"
+            },
+            {
+                "text": "BBC Shop",
+                "link": "https://shop.bbc.com/"
+            },
+            {
+                "text": "BritBox",
+                "link": "https://www.britbox.com/?utm_source=bbc.com&utm_medium=referral&utm_campaign=footer"
+            },
+            {
+                "text": "BBC in other languages",
+                "link": null
+            },
+            {
+                "text": "Oduu Afaan Oromootiin",
+                "link": "https://www.bbc.com/afaanoromoo"
+            },
+            {
+                "text": "Amharic ዜና በአማርኛ",
+                "link": "https://www.bbc.com/amharic"
+            },
+            {
+                "text": "Arabic عربي",
+                "link": "https://www.bbc.com/arabic"
+            },
+            {
+                "text": "Azeri AZƏRBAYCAN",
+                "link": "https://www.bbc.com/azeri"
+            },
+            {
+                "text": "Bangla বাংলা",
+                "link": "https://www.bbc.com/bengali"
+            },
+            {
+                "text": "Burmese မြန်မာ",
+                "link": "https://www.bbc.com/burmese"
+            },
+            {
+                "text": "Chinese 中文网",
+                "link": "https://www.bbc.com/zhongwen/simp"
+            },
+            {
+                "text": "Dari دری",
+                "link": "https://www.bbc.com/dari"
+            },
+            {
+                "text": "French AFRIQUE",
+                "link": "https://www.bbc.com/afrique"
+            },
+            {
+                "text": "Hausa HAUSA",
+                "link": "https://www.bbc.com/hausa"
+            },
+            {
+                "text": "Hindi हिन्दी",
+                "link": "https://www.bbc.com/hindi"
+            },
+            {
+                "text": "Gaelic NAIDHEACHDAN",
+                "link": "https://www.bbc.com/naidheachdan"
+            },
+            {
+                "text": "Gujarati ગુજરાતીમાં સમાચાર",
+                "link": "https://www.bbc.com/gujarati"
+            },
+            {
+                "text": "Igbo AKỤKỌ N’IGBO",
+                "link": "https://www.bbc.com/igbo"
+            },
+            {
+                "text": "Indonesian INDONESIA",
+                "link": "https://www.bbc.com/indonesia"
+            },
+            {
+                "text": "Japanese 日本語",
+                "link": "https://www.bbc.com/japanese"
+            },
+            {
+                "text": "Kinyarwanda GAHUZA",
+                "link": "https://www.bbc.com/gahuza"
+            },
+            {
+                "text": "Kirundi KIRUNDI",
+                "link": "https://www.bbc.com/gahuza"
+            },
+            {
+                "text": "Korean 한국어",
+                "link": "https://www.bbc.com/korean"
+            },
+            {
+                "text": "Kyrgyz Кыргыз",
+                "link": "https://www.bbc.com/kyrgyz"
+            },
+            {
+                "text": "Marathi मराठी",
+                "link": "https://www.bbc.com/marathi"
+            },
+            {
+                "text": "Nepali नेपाली",
+                "link": "https://www.bbc.com/nepali"
+            },
+            {
+                "text": "Noticias para hispanoparlantes",
+                "link": "https://www.bbc.com/mundo"
+            },
+            {
+                "text": "Pashto پښتو",
+                "link": "https://www.bbc.com/pashto"
+            },
+            {
+                "text": "Persian فارسی",
+                "link": "https://www.bbc.com/persian"
+            },
+            {
+                "text": "Pidgin",
+                "link": "https://www.bbc.com/pidgin"
+            },
+            {
+                "text": "Polish PO POLSKU",
+                "link": "https://www.bbc.com/polska"
+            },
+            {
+                "text": "Portuguese BRASIL",
+                "link": "https://www.bbc.com/portuguese"
+            },
+            {
+                "text": "Punjabi ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ",
+                "link": "https://www.bbc.com/punjabi"
+            },
+            {
+                "text": "Russian НА РУССКОМ",
+                "link": "https://www.bbc.com/russian"
+            },
+            {
+                "text": "Serbian  NA SRPSKOM",
+                "link": "https://www.bbc.com/serbian/lat"
+            },
+            {
+                "text": "Sinhala සිංහල",
+                "link": "https://www.bbc.com/sinhala"
+            },
+            {
+                "text": "Somali SOMALI",
+                "link": "https://www.bbc.com/somali"
+            },
+            {
+                "text": "Swahili  HABARI KWA KISWAHILI",
+                "link": "https://www.bbc.com/swahili"
+            },
+            {
+                "text": "Tamil தமிழில் செய்திகள்",
+                "link": "https://www.bbc.com/tamil"
+            },
+            {
+                "text": "Telugu తెలుగు వార్తలు",
+                "link": "https://www.bbc.com/telugu"
+            },
+            {
+                "text": "Thai ข่าวภาษาไทย",
+                "link": "https://www.bbc.com/thai"
+            },
+            {
+                "text": "Tigrinya ዜና ብትግርኛ",
+                "link": "https://www.bbc.com/tigrinya"
+            },
+            {
+                "text": "Turkish TÜRKÇE",
+                "link": "https://www.bbc.com/turkce"
+            },
+            {
+                "text": "Ukrainian УКРАЇНСЬКA",
+                "link": "https://www.bbc.com/ukrainian"
+            },
+            {
+                "text": "Urdu اردو",
+                "link": "https://www.bbc.com/urdu"
+            },
+            {
+                "text": "Uzbek O'ZBEK",
+                "link": "https://www.bbc.com/uzbek"
+            },
+            {
+                "text": "Vietnamese TIẾNG VIỆT",
+                "link": "https://www.bbc.com/vietnamese"
+            },
+            {
+                "text": "Welsh NEWYDDION",
+                "link": "https://www.bbc.com/cymrufyw"
+            },
+            {
+                "text": "Yoruba  ÌRÒYÌN NÍ YORÙBÁ",
+                "link": "https://www.bbc.com/yoruba"
+            },
+            {
+                "text": "Terms of Use",
+                "link": "https://www.bbc.com/pages/terms-of-use"
+            },
+            {
+                "text": "Subscription Terms",
+                "link": "https://www.bbc.com/pages/subscription-terms"
+            },
+            {
+                "text": "About the BBC",
+                "link": "https://www.bbc.co.uk/aboutthebbc"
+            },
+            {
+                "text": "Privacy Policy",
+                "link": "https://www.bbc.com/pages/privacy-policy"
+            },
+            {
+                "text": "Cookies",
+                "link": "https://www.bbc.com/usingthebbc/cookies/"
+            },
+            {
+                "text": "Accessibility Help",
+                "link": "https://www.bbc.co.uk/accessibility/"
+            },
+            {
+                "text": "Contact the BBC",
+                "link": "https://www.bbc.co.uk/contact"
+            },
+            {
+                "text": "Advertise with us",
+                "link": "https://advertising.bbcstudios.com/"
+            },
+            {
+                "text": "Do not share or sell my info",
+                "link": "https://www.bbc.com/usingthebbc/cookies/how-can-i-change-my-bbc-cookie-settings/"
+            },
+            {
+                "text": "BBC.com Help & FAQs",
+                "link": "https://help.bbc.com/hc/"
+            },
+            {
+                "text": "Content Index",
+                "link": "https://www.bbc.com/pages/content-index"
+            },
+            {
+                "text": "Set Preferred Source",
+                "link": "https://www.bbc.com/future/article/20260128-how-to-make-google-put-trusted-sources-up-top-when-you-search"
+            },
+            {
+                "text": "Read about our approach to external linking.",
+                "link": "https://www.bbc.co.uk/editorialguidelines/guidance/feeds-and-links"
+            }
+        ],
+        "status": "ok"
+    }
+]
