@@ -1,6 +1,9 @@
 # Structured Web Data Extraction (Compliant Hybrid Mode)
 
 ## Installation
+python -m venv venv
+
+venv/Scripts/activate
 
 pip install requests beautifulsoup4 playwright
 
